@@ -1,0 +1,47 @@
+.container {
+  padding: 5rem;
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+input {
+  padding: 1rem;
+  font-size: 1.6rem;
+  border: 0.25rem solid var(--primary);
+  border-radius: 0.8rem;
+}
+
+button {
+  padding: 1rem;
+  font-size: 1.6rem;
+  background-color: var(--primary);
+  border: none;
+  border-radius: 0.8rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--primary-dark);
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
